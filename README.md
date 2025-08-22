@@ -3,7 +3,7 @@
 <h2>👨‍💻 Information Technology Projects:</h2>
 
 - <b>osTicket (Help Desk Ticketing System)</b>
-  - [osTicket: Post-Installation Configuration](https://github.com/VKhalil642025/OS-Ticket-post-installation)
+  - [osTicket: os-Ticket Managing](https://github.com/VKhalil642025/OS-Ticket-Managing)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/VKhalil642025/OS-Ticket-Lifestyle-)
 - <b>Microsoft Azure</b>
   - [Configuring Active Directory within Azure VMs](https://github.com/VKhalil642025/Active-Directory-within-Azure)
